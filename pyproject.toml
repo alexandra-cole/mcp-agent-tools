@@ -1,0 +1,25 @@
+[project]
+name = "mcp-agent-tools"
+version = "1.0.0"
+description = "Tool-augmented AI ops assistant built on the Model Context Protocol (FastMCP server + stdio client + function-calling loop)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.12,<2",
+    "openai>=1.40",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "aiosqlite>=0.20",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "python-dotenv>=1.0",
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "streamlit>=1.36",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

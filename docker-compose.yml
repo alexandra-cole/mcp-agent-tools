@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    container_name: mcp-agent-tools
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped
+    read_only: true          # container filesystem is immutable...
+    tmpfs:
+      - /tmp                 # ...except scratch space
+      - /home/appuser
