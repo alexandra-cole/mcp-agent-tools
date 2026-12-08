@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# probe artifacts (should never be created - the guardrails block ATTACH)
+pwned.db
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# NOTE: data/enterprise_ops.db is intentionally committed (it is also
+# re-created automatically by data/seed_db.py if missing).

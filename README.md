@@ -89,7 +89,7 @@ sequenceDiagram
 * Internet access, used for the live Open-Meteo weather tool. No key is needed.
 
 ```bash
-git clone https://github.com/<your-username>/mcp-agent-tools.git
+git clone https://github.com/alexandra-cole/mcp-agent-tools.git
 cd mcp-agent-tools
 uv python pin 3.11
 uv sync                         # creates .venv and installs everything in pyproject.toml
